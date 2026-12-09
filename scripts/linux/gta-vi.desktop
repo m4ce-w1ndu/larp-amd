@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Grand Theft Auto VI
+Comment=Launch Grand Theft Auto VI via larp-amd (Proton-GE)
+Exec=/mnt/data/Downloads/GTA.6.Recomp-InsaneRamZes/Game/launch-larp.sh
+Path=/mnt/data/Downloads/GTA.6.Recomp-InsaneRamZes/Game
+Icon=/home/quark/.local/share/icons/gta-vi.png
+Terminal=false
+Categories=Game;
+StartupNotify=false
